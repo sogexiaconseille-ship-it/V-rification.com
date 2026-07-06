@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Vérification de marchandise</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#f2f2f2;
+text-align:center;
+padding:50px;
+}
+.box{
+background:white;
+padding:20px;
+border-radius:10px;
+max-width:400px;
+margin:auto;
+}
+input{
+width:90%;
+padding:10px;
+margin:10px;
+}
+button{
+padding:10px 20px;
+background:green;
+color:white;
+border:none;
+border-radius:5px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>Vérifiez la validité de votre marchandise</h2>
+
+<input type="text" id="code" placeholder="Entrez votre code">
+
+<button onclick="verifier()">Vérifier</button>
+
+<p id="resultat"></p>
+</div>
+
+<script>
+function verifier(){
+let code=document.getElementById("code").value;
+
+if(code==="ABC123"){
+document.getElementById("resultat").innerHTML="✅ Marchandise valide.";
+}else{
+document.getElementById("resultat").innerHTML="❌ Code invalide.";
+}
+}
+</script>
+
+</body>
+  </html>
